@@ -1,0 +1,27 @@
+{
+  "slug": "paciencia-rabiscada",
+  "title": "Paciência Rabiscada",
+  "author": "Matheus",
+  "authorClass": "8º B",
+  "discipline": "Interdisciplinar",
+  "grades": [
+    "6º ano",
+    "7º ano",
+    "8º ano",
+    "9º ano"
+  ],
+  "tags": [
+    "paciência",
+    "cartas",
+    "curiosidades",
+    "conhecimentos gerais",
+    "revisão"
+  ],
+  "description": "Jogo de Paciência em estilo rabisco de caderno com perguntas curiosas e respostas divertidas de várias matérias escolares.",
+  "instructions": "Clique no monte para revelar uma carta de pergunta curiosa e escolha entre as cartas espalhadas na mesa a resposta certa para limpar o baralho antes de perder suas 3 vidas.",
+  "duration": "2-4 min",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "cover": "cover.svg",
+  "createdAt": "2026-11-30"
+}
